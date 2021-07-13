@@ -16,4 +16,4 @@ What is the syntax/command for cloning a repository in git?
 * Here, the intent name is `git_clone` and the response to be returned by the library is `git clone <repo_url>`.
 * The following 3 lines are the possible user utterances for the `git clone` intent.
 * By following the same `intent,response` template, you can add more intents and send us a pull request 💪 . 
-* The maintainers would review your pull request and merge it everything is fine 💻.
+* The maintainers would review your pull request and merge it if all changes look good 💻.
