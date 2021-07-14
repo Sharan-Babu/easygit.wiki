@@ -1,3 +1,4 @@
+## Github Actions
 [Github Actions](https://github.com/features/actions) let you automate several steps of your workflow. In the case of [easygit](https://github.com/Sharan-Babu/easygit), we have used Github Actions to lint our files and to publish a new version of our package to PyPI whenever we Release a specific state of our repository. Hence, we are able to maintain and upgrade our Python Package from Github itself. 
 
 What is Linting?
@@ -12,5 +13,13 @@ When a new Action is added to the repo, a subdirectory called `/.github/workflow
 
 For example, [here](https://github.com/Sharan-Babu/easygit/tree/main/.github/workflows), you can see that there are 2 files: `python-app.yml` and `python-publish.yml`. The first one is used to lint applications upon push and the second one to publish PyPI package upon release. The Github Actions Documentation is the best place to learn more about the configurable options. If your use case is common, you should easily be able to find relevant workflow online.
 
+## Github Releases
 What are Releases?
 Github Releases let you create a downloadable snapshot of your repository. This lets users download any specific version of your repository. You can check out this repo's releases [here](https://github.com/Sharan-Babu/easygit/releases). 
+
+## Github Secrets
+A short note on SECRETS🔐:
+They are encrypted environment variable which you can create in a repository. Visitors and other unauthorized people will not be able to see/access this key. This can come in handy when you want to store important configuration settings securely, store API keys or other deployment keys. For example, in this repo, you can find secret keys being used in one of the Github Actions and this key is called  `PYPI_KEY`. This key is required to publish newer versions of a library to PyPI and hence it has been used securely with the help of Github Secrets as it is not information to be shared.
+
+You can set up your own keys by navigating to the Secrets Section in your repository settings. In my case, the name of the key is `PYPI_KEY` so to access it in the Actions YAML File, you have to use the syntax:<br>
+`${{ secrets.PYPI_KEY }}`
