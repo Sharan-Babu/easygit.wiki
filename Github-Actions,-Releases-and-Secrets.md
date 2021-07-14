@@ -9,7 +9,7 @@ To know more about creating a Python Library, read: [Creating a Python Library](
 How to create Github Actions?
 Go to the Actions tab available in your repository. Here, you can find workflow created by Github as well as other 3rd parties. Choose a suitable one for your use case. Basically, an action is triggered when a corresponding event occurs. Ex: Lint code each time code has been pushed or run test files whenever a Pull Request is created. This automation saves the maintainers, developers a lot of time and ensures that breaking changes aren't introduced in the codebase.
 
-When a new Action is added to the repo, a subdirectory called `/.github/workflow/` is created where you can find the YAML configuration files of all created actions. These config files can be changed as per your needs. You can also set up Action notifications. This is handy because you can enable email notifications to be triggered if someone tried to push new code and the new code failed the pre-written tests.
+When a new Action is added to the repo, a subdirectory called `/.github/workflows/` is created where you can find the YAML configuration files of all created actions. These config files can be changed as per your needs. You can also set up Action notifications. This is handy because you can enable email notifications to be triggered if someone tried to push new code and the new code failed the pre-written tests.
 
 ![actions file](https://github.com/Sharan-Babu/Paper-Search-ElasticSearch/blob/main/ac1.PNG)
 
