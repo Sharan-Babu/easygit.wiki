@@ -12,3 +12,8 @@ Example Pictures:
 ![FAQ](https://github.com/Sharan-Babu/Paper-Search-ElasticSearch/blob/main/discuss1.PNG)
 
 ![Discussions](https://github.com/Sharan-Babu/Paper-Search-ElasticSearch/blob/main/discuss2.PNG)
+
+### Github Wiki
+A little ironic that I am using Github Wikis to write what they are about. [Here](https://github.com/Sharan-Babu/easygit/wiki), you can host your repository's documentation. In this case, we are using it to share other information as well.
+
+![Wiki image](https://github.com/Sharan-Babu/Paper-Search-ElasticSearch/blob/main/wiki1.PNG)
