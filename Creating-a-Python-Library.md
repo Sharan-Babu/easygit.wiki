@@ -17,7 +17,7 @@ Here is the file structure to follow:
 * README.md
 
 Let us have a look at what each file is to contain:
-### __init__.py
+### \_\_init\_\_.py
 This file is executed automatically when you import the package. So, include all relative imports here which might be useful when using the library. For example, in the reference repository I mentioned earlier, you can find `from .easygit import Easygit` within `__init__.py`. This is because `Easygit` is the name of the class inside `easygit.py` which implements all the core logic and thereby has been called upon by making a relative import. 
 
 ### setup.py
