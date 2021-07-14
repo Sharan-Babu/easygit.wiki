@@ -1,5 +1,5 @@
 ## Github Actions
-[Github Actions](https://github.com/features/actions) let you automate several steps of your workflow. In the case of [easygit](https://github.com/Sharan-Babu/easygit), we have used Github Actions to lint our files and to publish a new version of our package to PyPI whenever we Release a specific state of our repository. Hence, we are able to maintain and upgrade our Python Package from Github itself. 
+[Github Actions](https://github.com/features/actions) let you automate several workflows related to repository code changes. In the case of [easygit](https://github.com/Sharan-Babu/easygit), we have used Github Actions to lint our files and to publish a new version of our package to PyPI whenever we Release a specific state of our repository. Hence, we are able to maintain and upgrade our Python Package from Github itself. 
 
 What is Linting?
 Used to flag potential programming errors or maintain a consistent code style.
