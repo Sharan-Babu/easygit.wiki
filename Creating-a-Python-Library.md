@@ -70,6 +70,7 @@ Choose a suitable _license_ for your code/library. You can have a look at the di
 Now, you have everything you need to upload your library to PyPI.
 
 Open your terminal, go to the directory which contains all the above files and follow the steps below:
+
 Step 1:
 ~~~
 python setup.py sdist
