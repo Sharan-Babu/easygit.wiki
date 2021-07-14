@@ -11,15 +11,27 @@ Go to the Actions tab available in your repository. Here, you can find workflow 
 
 When a new Action is added to the repo, a subdirectory called `/.github/workflow/` is created where you can find the YAML configuration files of all created actions. These config files can be changed as per your needs. You can also set up Action notifications. This is handy because you can enable email notifications to be triggered if someone tried to push new code and the new code failed the pre-written tests.
 
+![actions file](https://github.com/Sharan-Babu/Paper-Search-ElasticSearch/blob/main/ac1.PNG)
+
 For example, [here](https://github.com/Sharan-Babu/easygit/tree/main/.github/workflows), you can see that there are 2 files: `python-app.yml` and `python-publish.yml`. The first one is used to lint applications upon push and the second one to publish PyPI package upon release. The Github Actions Documentation is the best place to learn more about the configurable options. If your use case is common, you should easily be able to find relevant workflow online.
+
+Inspecting Action runs:
+![action runs](https://github.com/Sharan-Babu/Paper-Search-ElasticSearch/blob/main/ac2.PNG)
+
+Individual run inspection:
+![individual run](https://github.com/Sharan-Babu/Paper-Search-ElasticSearch/blob/main/ac3.PNG)
 
 ## Github Releases
 What are Releases?
 Github Releases let you create a downloadable snapshot of your repository. This lets users download any specific version of your repository. You can check out this repo's releases [here](https://github.com/Sharan-Babu/easygit/releases). 
 
+![easygit Releases](https://github.com/Sharan-Babu/Paper-Search-ElasticSearch/blob/main/ac4.PNG)
+
 ## Github Secrets
 A short note on SECRETS🔐:
 They are encrypted environment variable which you can create in a repository. Visitors and other unauthorized people will not be able to see/access this key. This can come in handy when you want to store important configuration settings securely, store API keys or other deployment keys. For example, in this repo, you can find secret keys being used in one of the Github Actions and this key is called  `PYPI_KEY`. This key is required to publish newer versions of a library to PyPI and hence it has been used securely with the help of Github Secrets as it is not information to be shared.
+
+![Github Secrets](https://github.com/Sharan-Babu/Paper-Search-ElasticSearch/blob/main/ac5.PNG)
 
 You can set up your own keys by navigating to the Secrets Section in your repository settings. In my case, the name of the key is `PYPI_KEY` so to access it in the Actions YAML File, you have to use the syntax:<br>
 `${{ secrets.PYPI_KEY }}`
