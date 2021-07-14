@@ -16,9 +16,11 @@ When a new Action is added to the repo, a subdirectory called `/.github/workflow
 For example, [here](https://github.com/Sharan-Babu/easygit/tree/main/.github/workflows), you can see that there are 2 files: `python-app.yml` and `python-publish.yml`. The first one is used to lint applications upon push and the second one to publish PyPI package upon release. The Github Actions Documentation is the best place to learn more about the configurable options. If your use case is common, you should easily be able to find relevant workflow online.
 
 Inspecting Action runs:
+
 ![action runs](https://github.com/Sharan-Babu/Paper-Search-ElasticSearch/blob/main/ac2.PNG)
 
 Individual run inspection:
+
 ![individual run](https://github.com/Sharan-Babu/Paper-Search-ElasticSearch/blob/main/ac3.PNG)
 
 ## Github Releases
@@ -29,7 +31,7 @@ Github Releases let you create a downloadable snapshot of your repository. This 
 
 ## Github Secrets
 A short note on SECRETS🔐:
-They are encrypted environment variable which you can create in a repository. Visitors and other unauthorized people will not be able to see/access this key. This can come in handy when you want to store important configuration settings securely, store API keys or other deployment keys. For example, in this repo, you can find secret keys being used in one of the Github Actions and this key is called  `PYPI_KEY`. This key is required to publish newer versions of a library to PyPI and hence it has been used securely with the help of Github Secrets as it is not information to be shared.
+They are encrypted environment variable which you can create in a repository. Visitors and other unauthorized people will not be able to see/access this key. This can come in handy when you want to store important configuration settings securely, store API keys or other deployment keys. For example, in this repo, you can find secret keys being used in one of the Github Actions and this key is called  `PYPI_KEY`. This key is required to publish newer versions of a library to PyPI and hence it has been used securely with the help of Github Secrets as it is not information to be shared. PyPI key can be created in the Settings section of the corresponding PyPI Project.
 
 ![Github Secrets](https://github.com/Sharan-Babu/Paper-Search-ElasticSearch/blob/main/ac5.PNG)
 
