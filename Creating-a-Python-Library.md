@@ -1,4 +1,4 @@
-If you have used Python even for only a short while, you are likely to have imported some library using the `import` keyword. In this short wiki page, we are going to go over how you can convert your own python files into a library that others could eventually install and use. 
+If you have used Python even for only a short while, you are likely to have imported some library using the `import` keyword. In this short wiki page, we are going to go over how you can convert your own Python files into a library that others could eventually install and use. 
 
 Python libraries are created by pushing them to an index called the [PyPI](https://pypi.org/)(Python Package Index). It is simply a repository of packages for Python. You install a library from PyPI using:
 ~~~
