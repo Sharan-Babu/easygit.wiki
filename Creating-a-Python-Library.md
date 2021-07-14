@@ -85,6 +85,8 @@ twine upload dist/*
 
 You will now be prompted to enter your PyPI account details (username and password). Enter your details and your package should have been successfully uploaded to PyPI. An URL will be returned in the above step which you can use to view and manage your library.
 
+![PyPI pic after Package upload](https://github.com/Sharan-Babu/Paper-Search-ElasticSearch/blob/main/pypi1.PNG)
+
 You can now try installing your own package!
 
 If you are to make changes to your library, follow the steps below once you are down with the changes:
