@@ -57,13 +57,15 @@ setup(
     ]
 )
 ~~~
-This file contains important metadata regarding your library. Almost everything in this section is self-explanatory as you just have to replace the field values with your own. For Example, You would change the name within the `setup()` function to the name of your library. Do check that the name you are entering is available. Similarly, you have description and long_description which will be displayed on the PyPI page after your files have been pushed to PyPI. Another important line in this file would be `install_requires`. Here, mention the names of the libraries which will have to be installed in order for your library to work, in other words, mention the dependencies. Fill other fields accordingly.
+This file contains important metadata about your library. Almost everything in this section is self-explanatory as you just have to replace the field values with your own. For Example, You would change the 'name' parameter within the `setup()` function to the name of your library. Do check that the name you are entering is available. Similarly, you have 'description' and 'long_description' which will be displayed on the PyPI page after your files have been pushed to PyPI. Another important line in this file would be `install_requires`. Here, mention the names of the libraries which will have to be installed in order for your library to work, in other words, mention the dependencies. Fill other fields accordingly.
 
 ### README.md
 This file should contain details like description of your library, how to use it and other guidelines, references which may help the user better use your library.
 
 ### LICENSE
 Choose a suitable _license_ for your code/library. You can have a look at the different types of LICENSES [here](https://opensource.org/licenses/).
+
+***
 
 Now, you have everything you need to upload your library to PyPI.
 
